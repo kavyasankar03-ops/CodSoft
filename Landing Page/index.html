@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CodSoft Internship Landing Page - Modern UI with glassmorphism design" />
+  <title>NexGen | CodSoft Internship Project</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <!-- Logo -->
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon"><i class="fas fa-bolt"></i></span>
+        <span class="logo-text">Nex<span class="accent">Gen</span></span>
+      </a>
+
+      <!-- Desktop Menu -->
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home"     class="nav-link active">Home</a></li>
+        <li><a href="#about"    class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="#contact"  class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- CTA Button -->
+      <a href="#contact" class="nav-cta btn-primary">Get Started</a>
+
+      <!-- Hamburger (mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="home">
+    <!-- Animated background blobs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <div class="hero-content">
+      <span class="hero-badge"><i class="fas fa-star"></i> CodSoft Internship Project</span>
+      <h1 class="hero-title">
+        Build the Future<br />
+        <span class="gradient-text">with Innovation</span>
+      </h1>
+      <p class="hero-desc">
+        A modern, responsive landing page crafted with glassmorphism design,
+        smooth animations, and a professional UI — ready to impress.
+      </p>
+      <div class="hero-btns">
+        <a href="#services" class="btn-primary">Explore Services <i class="fas fa-arrow-right"></i></a>
+        <a href="#about"    class="btn-ghost">Learn More</a>
+      </div>
+      <!-- Floating stats -->
+      <div class="hero-stats">
+        <div class="stat-card glass">
+          <span class="stat-num">50+</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-card glass">
+          <span class="stat-num">10K+</span>
+          <span class="stat-label">Users</span>
+        </div>
+        <div class="stat-card glass">
+          <span class="stat-num">99%</span>
+          <span class="stat-label">Satisfaction</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero image / illustration -->
+    <div class="hero-visual">
+      <div class="hero-card glass">
+        <div class="card-dots">
+          <span></span><span></span><span></span>
+        </div>
+        <div class="code-lines">
+          <p><span class="kw">const</span> <span class="fn">buildFuture</span> = () =&gt; {"{}"}</p>
+          <p>&nbsp;&nbsp;<span class="kw">return</span> <span class="str">"Innovation"</span>;</p>
+          <p>{"}"}</p>
+          <p>&nbsp;</p>
+          <p><span class="fn">buildFuture</span>();</p>
+        </div>
+        <div class="pulse-dot"></div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <a href="#about" class="scroll-down" aria-label="Scroll down">
+      <i class="fas fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Who We Are</span>
+        <h2 class="section-title">About <span class="gradient-text">NexGen</span></h2>
+        <p class="section-subtitle">
+          We are passionate developers building cutting-edge digital solutions that
+          transform ideas into beautiful, functional products.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <!-- Image / Visual side -->
+        <div class="about-visual" data-animate="slide-left">
+          <div class="about-img-wrap glass">
+            <i class="fas fa-laptop-code about-icon"></i>
+            <div class="about-glow"></div>
+          </div>
+          <div class="about-badge glass">
+            <i class="fas fa-award"></i>
+            <span>Top Rated</span>
+          </div>
+        </div>
+
+        <!-- Text side -->
+        <div class="about-text" data-animate="slide-right">
+          <h3>We Craft Digital Experiences</h3>
+          <p>
+            NexGen was created as part of the CodSoft internship programme to demonstrate
+            professional-grade web development skills — from clean architecture to stunning UI design.
+          </p>
+          <p>
+            Our approach combines modern frameworks, best practices, and a passion for pixel-perfect
+            design to deliver solutions that stand out.
+          </p>
+
+          <div class="about-skills">
+            <div class="skill-bar">
+              <div class="skill-info"><span>Web Design</span><span>95%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="95"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-info"><span>Development</span><span>90%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-info"><span>UI/UX Design</span><span>85%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES SECTION ========== -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">What We Offer</span>
+        <h2 class="section-title">Our <span class="gradient-text">Services</span></h2>
+        <p class="section-subtitle">Comprehensive solutions tailored to your digital needs.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Card 1 -->
+        <div class="service-card glass" data-animate="fade-up" data-delay="0">
+          <div class="card-icon"><i class="fas fa-code"></i></div>
+          <h3>Web Development</h3>
+          <p>Responsive, fast, and scalable websites built with modern technologies and best practices.</p>
+          <a href="#contact" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <!-- Card 2 -->
+        <div class="service-card glass" data-animate="fade-up" data-delay="100">
+          <div class="card-icon"><i class="fas fa-palette"></i></div>
+          <h3>UI/UX Design</h3>
+          <p>Beautiful, intuitive interfaces designed with the user in mind — pixel-perfect every time.</p>
+          <a href="#contact" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <!-- Card 3 -->
+        <div class="service-card glass" data-animate="fade-up" data-delay="200">
+          <div class="card-icon"><i class="fas fa-mobile-alt"></i></div>
+          <h3>Mobile-First</h3>
+          <p>Every project is built mobile-first, ensuring a flawless experience on every screen size.</p>
+          <a href="#contact" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <!-- Card 4 -->
+        <div class="service-card glass" data-animate="fade-up" data-delay="300">
+          <div class="card-icon"><i class="fas fa-rocket"></i></div>
+          <h3>Performance</h3>
+          <p>Optimised for speed and SEO — because every millisecond counts in today's digital world.</p>
+          <a href="#contact" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <!-- Card 5 -->
+        <div class="service-card glass" data-animate="fade-up" data-delay="400">
+          <div class="card-icon"><i class="fas fa-shield-alt"></i></div>
+          <h3>Security</h3>
+          <p>Built with security in mind — protecting your data and your users at every layer.</p>
+          <a href="#contact" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <!-- Card 6 -->
+        <div class="service-card glass" data-animate="fade-up" data-delay="500">
+          <div class="card-icon"><i class="fas fa-chart-line"></i></div>
+          <h3>Analytics</h3>
+          <p>Data-driven insights to help you grow — track, measure, and improve what matters most.</p>
+          <a href="#contact" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURES SECTION ========== -->
+  <section class="features section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Why Choose Us</span>
+        <h2 class="section-title">Key <span class="gradient-text">Features</span></h2>
+        <p class="section-subtitle">Everything you need to build, launch, and grow — in one place.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-item" data-animate="fade-up" data-delay="0">
+          <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+          <h4>Lightning Fast</h4>
+          <p>Blazing performance optimised for Core Web Vitals.</p>
+        </div>
+        <div class="feature-item" data-animate="fade-up" data-delay="100">
+          <div class="feature-icon"><i class="fas fa-paint-brush"></i></div>
+          <h4>Modern Design</h4>
+          <p>Glassmorphism, gradients, and premium aesthetics.</p>
+        </div>
+        <div class="feature-item" data-animate="fade-up" data-delay="200">
+          <div class="feature-icon"><i class="fas fa-cogs"></i></div>
+          <h4>Customisable</h4>
+          <p>Every element is easy to tailor to your brand.</p>
+        </div>
+        <div class="feature-item" data-animate="fade-up" data-delay="300">
+          <div class="feature-icon"><i class="fas fa-lock"></i></div>
+          <h4>Secure</h4>
+          <p>Industry-standard security baked in from day one.</p>
+        </div>
+        <div class="feature-item" data-animate="fade-up" data-delay="400">
+          <div class="feature-icon"><i class="fas fa-headset"></i></div>
+          <h4>24/7 Support</h4>
+          <p>Round-the-clock help whenever you need it.</p>
+        </div>
+        <div class="feature-item" data-animate="fade-up" data-delay="500">
+          <div class="feature-icon"><i class="fas fa-sync-alt"></i></div>
+          <h4>Regular Updates</h4>
+          <p>Always up-to-date with the latest standards.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Get In Touch</span>
+        <h2 class="section-title">Contact <span class="gradient-text">Us</span></h2>
+        <p class="section-subtitle">Have a project in mind? Let's talk about it.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Info cards -->
+        <div class="contact-info" data-animate="slide-left">
+          <div class="info-card glass">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Email</h4>
+              <p>hello@nexgen.dev</p>
+            </div>
+          </div>
+          <div class="info-card glass">
+            <i class="fas fa-phone-alt"></i>
+            <div>
+              <h4>Phone</h4>
+              <p>+91 98765 43210</p>
+            </div>
+          </div>
+          <div class="info-card glass">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Location</h4>
+              <p>India</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <form class="contact-form glass" id="contact-form" data-animate="slide-right" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="john@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-full" id="submit-btn">
+            Send Message <i class="fas fa-paper-plane"></i>
+          </button>
+          <p class="form-success" id="form-success">
+            <i class="fas fa-check-circle"></i> Message sent! We'll get back to you soon.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo">
+            <span class="logo-icon"><i class="fas fa-bolt"></i></span>
+            <span class="logo-text">Nex<span class="accent">Gen</span></span>
+          </a>
+          <p>Building the future, one pixel at a time. A CodSoft internship project.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-btn" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Web Development</a></li>
+            <li><a href="#services">UI/UX Design</a></li>
+            <li><a href="#services">Mobile-First</a></li>
+            <li><a href="#services">Performance</a></li>
+            <li><a href="#services">Analytics</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="footer-newsletter">
+          <h4>Stay Updated</h4>
+          <p>Subscribe to our newsletter for the latest updates.</p>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" placeholder="Enter your email" aria-label="Email for newsletter" />
+            <button type="submit" class="btn-primary"><i class="fas fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 NexGen. Built with <i class="fas fa-heart accent"></i> for CodSoft Internship.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- Main Script -->
+  <script src="script.js"></script>
+</body>
+</html>
